@@ -4,14 +4,14 @@
 Still Says
 
 ## Tagline
-Louisiana gave crime victims three years to apply, and its own form still says one. A Relate graph that walks statute to form and lists the documents that have not caught up.
+Louisiana gave crime victims three years to apply (Act 684, 2026); its own form still says one. A Relate graph of 51 programs that walks statute to form and finds what has not caught up.
 
 ## Story
 
 ## Inspiration
 Crime victim compensation can pay for a forensic exam, counseling, lost wages and a move after a violent crime. The rules live in four kinds of documents: the statute, the regulation, the program's own guidance pages, and the application form a person actually fills in. When a legislature changes the law, the form is the last thing to change.
 
-Louisiana is the clearest case I found. Act 684 of 2026 changed the time to apply from one year to three, effective Aug 1 2026. The state's application form, revised Feb 19 2025 and saved Oct 3 2026, says: "If you are filing later than one year, you must attach a letter of explanation." A survivor in month 14, reading that form, has a real reason to think she missed her chance. A NORC research brief (August 2024) found that incomplete applications were the most common reason for denial, and advocates read these forms with survivors every day.
+Louisiana is the clearest case I found. Act 684 of 2026 changed the time to apply from one year to three, effective Aug 1 2026. The state's application form, revised Feb 19 2025 and saved Oct 3 2026, says: "If you are filing later than one year, you must attach a letter of explanation." A survivor in month 14, reading that form, has a real reason to think the chance is gone. A NORC research brief (August 2024) found that incomplete applications were the most common reason for denial, and advocates read these forms with survivors every day.
 
 ## What it does
 Still Says is a Relate graph of crime victim compensation law for 51 programs: 2,730 rules, each tied to a verbatim quote and to the SHA-256 of the saved source it came from. It adds an authority ladder (statute, regulation, agency guidance, application form) and links each lower rule to the rule it restates on the layer above.
@@ -56,7 +56,7 @@ Which document controls which is a graph question. In a table it is a recursive 
 - Two saved sources disagree; the program decides which governs. This is legal information, not legal advice.
 
 ## Built with
-relate, cypher, python, neo4j-viz, mcp, git
+relate, cypher, python, neo4j-viz, mcp, git, claude-code
 
 ## Links
 - Repo: https://github.com/thesanatt/still-says
