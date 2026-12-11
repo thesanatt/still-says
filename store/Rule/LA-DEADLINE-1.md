@@ -4,7 +4,7 @@ category: filing_deadline
 engine_use: decision
 name: LA-DEADLINE-1
 p_from: crime
-p_years: 1
+p_years: 3
 pinpoint: Resume Digest of Act 684 (HB 969) on La. R.S. 46:1806(A)(1)
 summary: This law changed the time to apply from one year to three years, counted from the date of the crime.
 IN_CATEGORY:
