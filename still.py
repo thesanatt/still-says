@@ -63,7 +63,7 @@ def cmd_lag(a):
     rows = q(conn, (ROOT / "queries" / "01_still_says.cypher").read_text())
     if a.state:
         rows = [r for r in rows if r["state"] in a.state]
-    print(f"{len(rows)} reviewed cases where a lower document and the layer above it say different things.\n")
+    print(f"{len(rows)} reviewed case{'' if len(rows) == 1 else 's'} where a lower document and the layer above it say different things.\n")
     for r in rows:
         print(f"== {r['state']}: {r['about']}  (layers apart: {r['layers_apart']})")
         show(rule(conn, r["doc_rule"]), r["doc_rule"], "the lower document says")
