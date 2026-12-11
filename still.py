@@ -2,7 +2,7 @@
 
 Read-only. Every command opens ./store with read_only=True.
 
-  python still.py lag                              every reviewed case where a lower document disagrees with the law above it
+  python still.py lag [--state MD]                 every reviewed case where a lower document disagrees with the law above it
   python still.py amend before-act-684..act-684    what changed between two git tags, and which documents below it still say the old thing
   python still.py reprint --rule GA-REPORT-1       the documents that restate one rule, by distance down the authority ladder
   python still.py chain --state GA                 a statute, its guidance and its form, top down
@@ -61,6 +61,8 @@ def show(r, name, label):
 def cmd_lag(a):
     conn = db()
     rows = q(conn, (ROOT / "queries" / "01_still_says.cypher").read_text())
+    if a.state:
+        rows = [r for r in rows if r["state"] in a.state]
     print(f"{len(rows)} reviewed cases where a lower document and the layer above it say different things.\n")
     for r in rows:
         print(f"== {r['state']}: {r['about']}  (layers apart: {r['layers_apart']})")
@@ -173,7 +175,7 @@ def cmd_candidates(a):
 def main():
     ap = argparse.ArgumentParser(description="Still Says (Relate, read-only).")
     sub = ap.add_subparsers(dest="cmd", required=True)
-    sub.add_parser("lag")
+    p = sub.add_parser("lag"); p.add_argument("--state", action="append", help="only these states (repeatable)")
     p = sub.add_parser("amend"); p.add_argument("range")
     p = sub.add_parser("reprint"); p.add_argument("--rule", required=True)
     p = sub.add_parser("chain"); p.add_argument("--state", required=True)
