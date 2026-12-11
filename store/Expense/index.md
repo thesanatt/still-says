@@ -1,0 +1,21 @@
+# Expense
+
+- [[Expense/childcare]]
+- [[Expense/clothing_bedding]]
+- [[Expense/counseling]]
+- [[Expense/crime_scene_cleanup]]
+- [[Expense/dental]]
+- [[Expense/forensic_exam]]
+- [[Expense/funeral]]
+- [[Expense/legal]]
+- [[Expense/lost_wages]]
+- [[Expense/medical]]
+- [[Expense/other]]
+- [[Expense/prescription]]
+- [[Expense/property_replacement]]
+- [[Expense/relocation]]
+- [[Expense/security]]
+- [[Expense/temporary_housing]]
+- [[Expense/transportation]]
+- [[Expense/tuition]]
+

@@ -1,0 +1,7 @@
+[
+ {"low_rule": "LA-DOC-LATE", "high_rule": "LA-DEADLINE-1", "field": "filing period (years)", "low": "1", "high": "3"},
+ {"low_rule": "MD-DOC-POLICE", "high_rule": "MD-REPORT-1", "field": "police report", "low": "required for all claims", "high": "one of six accepted kinds of evidence"},
+ {"low_rule": "MO-RES-1", "high_rule": "MO-RES-2", "field": "crime in another state", "low": "apply in that state", "high": "Missouri residents may apply in Missouri if 595.020.5 is met"},
+ {"low_rule": "GA-REPORT-3", "high_rule": "GA-REPORT-2", "field": "report to authorities", "low": "must be reported", "high": "no police report needed for sexual assault after May 12 2008"},
+ {"low_rule": "GA-REPORT-2", "high_rule": "GA-REPORT-1", "field": "police report", "low": "not required (sexual assault)", "high": "report within 72 hours unless good cause"}
+]

@@ -1,0 +1,87 @@
+---
+type: Jurisdiction
+agency: Pennsylvania Commission on Crime and Delinquency (PCCD), Office of Victims' Services
+apply_url: https://www.pa.gov/services/pcv/apply-for-victims-compensation
+code: PA
+confidence: high
+name: Pennsylvania
+phone: 800-233-2339
+program: Victims Compensation Assistance Program (VCAP)
+statute: |-
+  Crime Victims Act, 18 P.S. 11.101 et seq. (compensation: 18 P.S. 11.701 to 11.710); 37 Pa. Code Chapter 411
+website: https://www.pa.gov/services/pcv/apply-for-victims-compensation
+HAS_RULE:
+  - "[[Rule/PA-ACP-1]]"
+  - "[[Rule/PA-CAP-1]]"
+  - "[[Rule/PA-CHILD-1]]"
+  - "[[Rule/PA-CHILD-2]]"
+  - "[[Rule/PA-CLEAN-1]]"
+  - "[[Rule/PA-COLL-1]]"
+  - "[[Rule/PA-COND-1]]"
+  - "[[Rule/PA-COND-2]]"
+  - "[[Rule/PA-COOP-1]]"
+  - "[[Rule/PA-COOP-2]]"
+  - "[[Rule/PA-COUNSEL-1]]"
+  - "[[Rule/PA-COUNSEL-2]]"
+  - "[[Rule/PA-COUNSEL-3]]"
+  - "[[Rule/PA-COUNSEL-4]]"
+  - "[[Rule/PA-COUNSEL-5]]"
+  - "[[Rule/PA-CRIME-1]]"
+  - "[[Rule/PA-DEADLINE-1]]"
+  - "[[Rule/PA-DEADLINE-2]]"
+  - "[[Rule/PA-DEADLINE-3]]"
+  - "[[Rule/PA-DEADLINE-4]]"
+  - "[[Rule/PA-DEADLINE-5]]"
+  - "[[Rule/PA-DEADLINE-6]]"
+  - "[[Rule/PA-DOC-1]]"
+  - "[[Rule/PA-DOC-2]]"
+  - "[[Rule/PA-DOC-3]]"
+  - "[[Rule/PA-DOC-4]]"
+  - "[[Rule/PA-DOC-5]]"
+  - "[[Rule/PA-DOC-6]]"
+  - "[[Rule/PA-DOC-7]]"
+  - "[[Rule/PA-DOC-8]]"
+  - "[[Rule/PA-DOC-9]]"
+  - "[[Rule/PA-EMERG-1]]"
+  - "[[Rule/PA-EXAM-1]]"
+  - "[[Rule/PA-EXAM-10]]"
+  - "[[Rule/PA-EXAM-2]]"
+  - "[[Rule/PA-EXAM-3]]"
+  - "[[Rule/PA-EXAM-4]]"
+  - "[[Rule/PA-EXAM-5]]"
+  - "[[Rule/PA-EXAM-6]]"
+  - "[[Rule/PA-EXAM-7]]"
+  - "[[Rule/PA-EXAM-8]]"
+  - "[[Rule/PA-EXAM-9]]"
+  - "[[Rule/PA-EXCL-1]]"
+  - "[[Rule/PA-EXCL-2]]"
+  - "[[Rule/PA-MED-1]]"
+  - "[[Rule/PA-MED-2]]"
+  - "[[Rule/PA-MED-3]]"
+  - "[[Rule/PA-MIN-1]]"
+  - "[[Rule/PA-RECCONF-1]]"
+  - "[[Rule/PA-RELOC-1]]"
+  - "[[Rule/PA-RELOC-2]]"
+  - "[[Rule/PA-RELOC-3]]"
+  - "[[Rule/PA-RELOC-4]]"
+  - "[[Rule/PA-REPORT-1]]"
+  - "[[Rule/PA-REPORT-2]]"
+  - "[[Rule/PA-REPORT-3]]"
+  - "[[Rule/PA-REPORT-4]]"
+  - "[[Rule/PA-REPORT-6]]"
+  - "[[Rule/PA-REPORT-7]]"
+  - "[[Rule/PA-RES-1]]"
+  - "[[Rule/PA-RES-2]]"
+  - "[[Rule/PA-SUBMIT-1]]"
+  - "[[Rule/PA-SUBMIT-2]]"
+  - "[[Rule/PA-SUBMIT-3]]"
+  - "[[Rule/PA-TIME-1]]"
+  - "[[Rule/PA-TIME-2]]"
+  - "[[Rule/PA-TRANS-1]]"
+  - "[[Rule/PA-TRANS-2]]"
+  - "[[Rule/PA-TRANS-3]]"
+  - "[[Rule/PA-WAGES-1]]"
+  - "[[Rule/PA-WAGES-2]]"
+---
+
+No source found that covers home security costs (locks, alarms, cameras); treat security as not covered unless the program confirms. Phones are not named anywhere; the general property loss/damage exclusion applies. The statute's emergency award limit is 'a rate set by the Office of Victims' Services'; the $5,000 figure comes from 37 Pa. Code 411.17 and matches the 2025 manual. Relocation lodging is $75 per day (PA-RELOC-4); relocation vehicle rental is $30 per day (37 Pa. Code 411.42(f)), not encoded separately. Travel caps (car rental $30/day, meals $28/day for trips of 50+ miles) are taken from the 2025 manual because the matching list in 37 Pa. Code 411.42(g) is introduced by a clause about death and funeral travel and reads ambiguously. Filing: the claim form (July 2024, the version linked from the PA.gov apply page) lists the mailing address, email, and the DAVE online portal; the PA.gov page also lists the Crime Victims App for online filing. The form's fax number (717-787-4306) is listed only as contact info and the manual mentions fax only for advocates sending supplemental bills, so no fax submission rule was added. No in-person filing method is stated.

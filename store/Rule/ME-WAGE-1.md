@@ -1,0 +1,17 @@
+---
+type: Rule
+category: covered_expense
+engine_use: decision
+fragment_url: https://legislature.maine.gov/statutes/5/title5sec3360.html#:~:text=lost%20wages
+name: ME-WAGE-1
+pinpoint: 5 M.R.S. 3360(4)
+summary: Lost wages are an eligible loss.
+COVERS:
+  - "[[Expense/lost_wages]]"
+IN_CATEGORY:
+  - "[[Category/covered_expense]]"
+QUOTES:
+  - "[[Source/ME-S6]]"
+---
+
+lost wages
