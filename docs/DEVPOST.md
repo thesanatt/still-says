@@ -60,4 +60,4 @@ relate, cypher, python, neo4j-viz, mcp, git, claude-code
 
 ## Links
 - Repo: https://github.com/thesanatt/still-says
-- Video: (YouTube link, unlisted, after upload)
+- Video: https://youtu.be/_wSs1Ut6JKs (unlisted, 1:39)
