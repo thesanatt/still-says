@@ -4,7 +4,7 @@ Louisiana gave crime victims three years to apply. Its application form still sa
 
 Still Says is a Relate graph of crime victim compensation law for all 50 states and DC. It places every saved source on an authority ladder (statute, regulation, agency guidance, application form), links each lower document to the rule above it, and lists the documents that say something different from the layer above them. When a law changes, it walks down from the changed note and names the forms that still need a reprint.
 
-Demo video (1:39, captions, voiceover): https://youtu.be/GuS0s-yXp3w
+Demo video (1:39, captions, voiceover): https://youtu.be/Xc_JujnStiM
 
 ## Run it in 3 commands
 
